@@ -1,0 +1,885 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aasha Arumugam Ramalingam — Marketing Operations & Data Portfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Lora:wght@400;500;600;700&display=swap');
+:root{
+  --petrol:#009999;--petrol-dk:#007A7A;--petrol-deep:#004D4D;
+  --navy:#0F2A3F;--navy-deep:#081826;--ink:#0A1620;
+  --accent:#00B4A0;--amber:#FFB000;--lime:#7FD957;
+  --slate:#33454F;--silver:#8497A0;--mist:#B8C7CD;
+  --paper:#FFFFFF;--offwhite:#F4F8F8;--line:#E2EBEB;
+  --sans:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --serif:'Lora',Georgia,serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--sans);color:var(--slate);font-size:15px;line-height:1.65;background:var(--paper);font-weight:300;-webkit-font-smoothing:antialiased;}
+a{color:inherit;text-decoration:none;}
+strong,b{font-weight:600;color:var(--navy);}
+h1,h2,h3{font-family:var(--serif);font-weight:700;color:var(--navy);line-height:1.14;}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(15,42,63,0.97);
+  backdrop-filter:blur(12px);padding:14px 40px;display:flex;align-items:center;justify-content:space-between;
+  border-bottom:1px solid rgba(0,180,160,0.25);}
+.brand{font-family:var(--serif);color:#fff;font-size:17px;}
+.brand span{color:var(--accent);}
+.nav-links{display:flex;gap:26px;align-items:center;}
+.nav-links a{color:var(--mist);font-size:12px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;transition:color .2s;}
+.nav-links a:hover{color:var(--accent);}
+@media(max-width:760px){.nav-links{display:none;}}
+
+/* HERO */
+.hero{min-height:100vh;background:var(--navy);color:#fff;display:flex;align-items:center;position:relative;overflow:hidden;padding:120px 8vw 70px;}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(0,153,153,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(0,153,153,0.06) 1px,transparent 1px);background-size:46px 46px;}
+.hero-glow{position:absolute;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(0,180,160,0.16),transparent 70%);top:-140px;right:-120px;}
+.hero-glow2{position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,176,0,0.07),transparent 70%);bottom:-60px;left:10%;}
+.hero-in{position:relative;z-index:2;max-width:860px;}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--accent);font-weight:600;display:flex;align-items:center;gap:12px;margin-bottom:22px;}
+.eyebrow::before{content:'';width:34px;height:2px;background:var(--accent);}
+.hero h1{font-size:clamp(40px,6vw,66px);color:#fff;line-height:1.05;margin-bottom:20px;}
+.hero h1 span{color:var(--accent);}
+.hero-sub{font-size:clamp(15px,2vw,18px);color:var(--mist);max-width:640px;line-height:1.7;margin-bottom:34px;font-weight:300;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:42px;max-width:680px;}
+.htag{background:rgba(0,180,160,0.12);border:1px solid rgba(0,180,160,0.35);color:var(--accent);font-size:12px;padding:6px 15px;border-radius:18px;}
+.hero-stats{display:flex;gap:44px;border-top:1px solid rgba(132,151,160,0.2);padding-top:26px;flex-wrap:wrap;}
+.hstat .n{font-family:var(--serif);font-size:36px;color:#fff;line-height:1;}
+.hstat .n i{color:var(--amber);font-style:normal;}
+.hstat .l{font-size:12px;color:var(--mist);margin-top:5px;}
+
+/* SECTION */
+section{padding:90px 8vw;}
+.sec-head{max-width:780px;margin-bottom:46px;}
+.kick{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--petrol);font-weight:600;display:flex;align-items:center;gap:11px;margin-bottom:16px;}
+.kick::before{content:'';width:30px;height:2px;background:var(--petrol);}
+.sec-head h2{font-size:clamp(30px,4vw,42px);margin-bottom:16px;}
+.sec-head p{font-size:16px;color:var(--silver);line-height:1.7;}
+.rule{width:48px;height:3px;background:var(--amber);border-radius:2px;margin:14px 0 0;}
+
+/* ABOUT */
+.about-wrap{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr;gap:52px;}
+.about-text p{font-size:15px;line-height:1.85;margin-bottom:18px;}
+.about-side{display:flex;flex-direction:column;gap:14px;}
+.fact{display:flex;gap:14px;padding:16px 18px;background:var(--offwhite);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;transition:box-shadow .2s;}
+.fact:hover{box-shadow:0 4px 20px rgba(0,153,153,0.10);}
+.fact .ic{font-size:20px;flex-shrink:0;margin-top:2px;}
+.fact h4{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--navy);margin-bottom:3px;}
+.fact p{font-size:12.5px;color:var(--silver);line-height:1.5;}
+@media(max-width:820px){.about-wrap{grid-template-columns:1fr;}}
+
+/* ══ PROJECT SHOWCASE (was LIVE DEMOS) ══ */
+.showcase{background:var(--navy);color:#fff;}
+.showcase .kick{color:var(--accent);}
+.showcase .kick::before{background:var(--accent);}
+.showcase .sec-head h2{color:#fff;}
+.showcase .sec-head p{color:var(--mist);}
+.proj-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+.proj{background:rgba(255,255,255,0.04);border:1px solid rgba(0,180,160,0.2);border-radius:14px;overflow:hidden;transition:.25s;display:flex;flex-direction:column;}
+.proj:hover{border-color:var(--accent);transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,0.3);}
+.proj.wide{grid-column:1/-1;}
+
+/* SVG preview panel */
+.proj-media{aspect-ratio:16/9;position:relative;overflow:hidden;border-bottom:1px solid rgba(0,180,160,0.18);}
+.proj.wide .proj-media{aspect-ratio:auto;min-height:200px;}
+.proj-media svg{width:100%;height:100%;display:block;}
+.proj-body{padding:20px 22px;flex:1;display:flex;flex-direction:column;}
+.proj-body h3{font-family:var(--sans);font-size:15px;font-weight:600;color:#fff;margin-bottom:8px;}
+.proj-body p{font-size:13px;color:var(--mist);line-height:1.65;flex:1;}
+.proj-meta{margin-top:16px;}
+.proj-meta .prob{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:4px;}
+.proj-meta .impact{font-size:12.5px;color:var(--lime);font-weight:500;}
+.proj-tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;}
+.dt{background:rgba(0,180,160,0.12);border:1px solid rgba(0,180,160,0.3);color:var(--accent);font-size:10.5px;padding:3px 10px;border-radius:11px;}
+@media(max-width:760px){.proj-grid{grid-template-columns:1fr;}.proj.wide{grid-column:auto;}}
+
+/* ══ CASE STUDIES ══ */
+.cs-section{background:var(--offwhite);}
+.cs{max-width:1100px;margin:0 auto;}
+.cs-card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 6px 28px rgba(15,42,63,0.06);margin-bottom:34px;}
+.cs-top{background:var(--navy);color:#fff;padding:26px 30px;position:relative;overflow:hidden;}
+.cs-top .glow{position:absolute;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(0,180,160,0.16),transparent 70%);top:-90px;right:-60px;}
+.cs-num{font-size:10.5px;letter-spacing:2.5px;color:var(--accent);font-weight:600;position:relative;z-index:2;}
+.cs-top h3{font-family:var(--serif);font-size:25px;color:#fff;margin-top:8px;position:relative;z-index:2;}
+.cs-flag{display:inline-block;margin-top:12px;font-size:10px;letter-spacing:1px;text-transform:uppercase;background:rgba(255,176,0,0.16);border:1px solid rgba(255,176,0,0.4);color:var(--amber);padding:4px 11px;border-radius:5px;position:relative;z-index:2;}
+.cs-body{padding:28px 30px;}
+.cs-4col{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-bottom:22px;}
+.cs-block{background:var(--offwhite);border-radius:10px;padding:16px 18px;border-left:3px solid var(--petrol);}
+.cs-block.solution{border-left-color:var(--accent);}
+.cs-block.tools{border-left-color:var(--amber);}
+.cs-block.impact{border-left-color:var(--lime);}
+.cs-lbl{font-size:9.5px;letter-spacing:2px;text-transform:uppercase;color:var(--petrol);font-weight:700;margin-bottom:8px;}
+.cs-block.solution .cs-lbl{color:var(--accent);}
+.cs-block.tools .cs-lbl{color:#b07800;}
+.cs-block.impact .cs-lbl{color:#4a9c20;}
+.cs-txt{font-size:13px;line-height:1.7;color:var(--slate);}
+.flow{background:var(--ink);border-radius:12px;padding:20px 22px;margin:16px 0;}
+.flow-t{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px;}
+.flow-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
+.node{background:rgba(0,180,160,0.13);border:1px solid rgba(0,180,160,0.38);border-radius:8px;padding:9px 12px;color:var(--accent);font-size:10.5px;font-weight:500;text-align:center;}
+.node small{color:rgba(184,199,205,0.7);font-weight:300;font-size:8.5px;display:block;margin-top:2px;}
+.node.amber{background:rgba(255,176,0,0.12);border-color:rgba(255,176,0,0.4);color:var(--amber);}
+.node.lime{background:rgba(127,217,87,0.10);border-color:rgba(127,217,87,0.35);color:var(--lime);}
+.arr{color:var(--silver);font-size:15px;}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px;}
+.kpi{background:linear-gradient(150deg,var(--navy),var(--petrol-deep));border-radius:10px;padding:15px 12px;text-align:center;}
+.kpi .n{font-family:var(--serif);font-size:26px;color:var(--amber);line-height:1;}
+.kpi .l{font-size:9.5px;color:var(--mist);margin-top:6px;line-height:1.35;}
+@media(max-width:760px){.cs-4col{grid-template-columns:1fr 1fr;}.kpis{grid-template-columns:repeat(2,1fr);}
+  .cs-4col{grid-template-columns:1fr;}}
+
+/* CALLOUT */
+.callout{max-width:1100px;margin:0 auto 36px;background:rgba(0,153,153,0.06);border:1px solid rgba(0,153,153,0.2);border-left:4px solid var(--petrol);border-radius:0 12px 12px 0;padding:18px 24px;}
+.callout p{font-size:13.5px;color:var(--slate);line-height:1.7;}
+.callout strong{color:var(--petrol-dk);}
+
+/* SKILLS */
+.skills-section{background:var(--paper);}
+.sk-wrap{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+.sk-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:0 2px 12px rgba(15,42,63,0.04);}
+.sk-card.proven{border-top:4px solid var(--petrol);}
+.sk-card.dev{border-top:4px solid var(--amber);}
+.sk-card h3{font-family:var(--sans);font-size:15px;font-weight:700;color:var(--navy);margin-bottom:4px;}
+.sk-card .tagline{font-size:12px;color:var(--silver);margin-bottom:16px;}
+.sk-row{margin-bottom:13px;}
+.sk-row .cat{font-size:10.5px;font-weight:700;color:var(--petrol-dk);letter-spacing:.5px;text-transform:uppercase;margin-bottom:6px;}
+.sk-chips{display:flex;flex-wrap:wrap;gap:6px;}
+.sc{background:var(--offwhite);border:1px solid var(--line);color:var(--slate);font-size:11px;padding:3px 10px;border-radius:11px;}
+.sk-card.dev .sc{background:rgba(255,176,0,0.08);border-color:rgba(255,176,0,0.3);color:#946000;}
+@media(max-width:760px){.sk-wrap{grid-template-columns:1fr;}}
+
+/* CONTACT */
+.contact{background:var(--navy);color:#fff;text-align:center;position:relative;overflow:hidden;}
+.contact .glow{position:absolute;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(0,180,160,0.16),transparent 70%);top:-140px;left:50%;transform:translateX(-50%);}
+.contact h2{font-family:var(--serif);font-size:clamp(28px,4vw,40px);color:#fff;position:relative;z-index:2;}
+.contact p{font-size:15px;color:var(--mist);max-width:540px;margin:16px auto 0;position:relative;z-index:2;line-height:1.7;}
+.contact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;max-width:900px;margin:34px auto 0;position:relative;z-index:2;}
+.contact-card{background:rgba(255,255,255,0.06);border:1px solid rgba(0,180,160,0.2);border-radius:12px;padding:18px 16px;text-align:center;}
+.contact-card .ic{font-size:22px;margin-bottom:8px;}
+.contact-card .lbl{font-size:9.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);margin-bottom:6px;}
+.contact-card .val{font-size:13px;color:#fff;word-break:break-all;}
+.contact-card a{color:var(--accent);}
+@media(max-width:760px){.contact-grid{grid-template-columns:1fr 1fr;}}
+
+footer{background:var(--navy-deep);color:var(--silver);font-size:11px;text-align:center;padding:24px;}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="brand">Aasha <span>Ramalingam</span></div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#cases">Case Studies</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-grid"></div><div class="hero-glow"></div><div class="hero-glow2"></div>
+  <div class="hero-in">
+    <div class="eyebrow">Marketing Operations · Data Analytics · Automation · Applied AI</div>
+    <h1>Aasha Arumugam<br><span>Ramalingam</span></h1>
+    <p class="hero-sub"><strong style="color:#00B4A0;font-weight:600;">Automation and integration engineer</strong> with 6+ years turning fragmented marketing and CRM processes into automated, measurable pipelines — delivering enterprise-grade workflow design, API integrations, and data-driven dashboards for global stakeholders. Now building in the modern MarOps stack: Power Automate, Snowflake, Power BI, and applied generative AI.</p>
+    <div class="hero-tags">
+      <span class="htag">Salesforce Sales Cloud</span><span class="htag">Marketing Cloud</span>
+      <span class="htag">REST / SOAP APIs</span><span class="htag">Workflow Automation</span>
+      <span class="htag">ETL Pipelines</span><span class="htag">KPI Dashboards</span>
+      <span class="htag">Power Automate</span><span class="htag">Generative AI &amp; LLMs</span>
+      <span class="htag">Prompt Engineering</span><span class="htag">Python</span>
+    </div>
+    <div class="hero-stats">
+      <div class="hstat"><div class="n">6<i>+</i></div><div class="l">Years enterprise delivery</div></div>
+      <div class="hstat"><div class="n">5</div><div class="l">Certifications</div></div>
+      <div class="hstat"><div class="n">3<i>+</i></div><div class="l">Global markets (US · IN · UAE)</div></div>
+      <div class="hstat"><div class="n">5</div><div class="l">Featured projects below</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="sec-head">
+    <div class="kick">01 — Profile</div>
+    <h2>A technical builder for global<br>marketing operations</h2>
+    <div class="rule"></div>
+  </div>
+  <div class="about-wrap">
+    <div class="about-text">
+      <p>I'm a marketing operations and data specialist with <strong>6+ years</strong> architecting enterprise CRM platforms, designing end-to-end workflow automation, and delivering data-driven dashboards for international stakeholders in the travel and healthcare sectors.</p>
+      <p>At <strong>Internova Travel Group</strong> (New York, US), I built the full Salesforce Sales Cloud and Marketing Cloud ecosystem — from automated lead routing and campaign attribution through to executive revenue dashboards — supporting US-based marketing and sales teams. At <strong>Optum</strong> (a UnitedHealth Group company), I engineered ETL data pipelines and analytics platforms transforming complex, multi-source clinical data into actionable visual insights.</p>
+      <p>My strongest edge is the combination of <strong>marketing operations thinking</strong> (funnel automation, campaign analytics, CRM governance) with <strong>technical depth</strong> (REST/SOAP APIs, CI/CD, security governance, Python, Salesforce Apex) — enabling me to both design and build the systems that drive operational efficiency.</p>
+      <p>I translate complex technical architecture for non-technical stakeholders fluently, thrive in cross-functional globally distributed environments, and am actively deepening hands-on capability in <strong>Power Automate, n8n, Snowflake, Power BI, and generative AI</strong> tooling.</p>
+    </div>
+    <div class="about-side">
+      <div class="fact"><div class="ic">⚙️</div><div><h4>End-to-End Automation</h4><p>Designed and delivered workflow automation across lead routing, campaign ops, case management, and data pipelines at enterprise scale.</p></div></div>
+      <div class="fact"><div class="ic">🔗</div><div><h4>API Integration Architecture</h4><p>Secure REST/SOAP API integrations unifying CRM, marketing platforms, data warehouses, and third-party tools across global systems.</p></div></div>
+      <div class="fact"><div class="ic">📊</div><div><h4>Data-Driven Dashboards</h4><p>KPI reporting and campaign attribution dashboards that give leadership real visibility into funnel performance and revenue impact.</p></div></div>
+      <div class="fact"><div class="ic">🧠</div><div><h4>AI-Augmented Workflows</h4><p>Einstein AI, LLM-based lead scoring, prompt engineering, and generative AI content tooling to accelerate marketing operations.</p></div></div>
+      <div class="fact"><div class="ic">🌐</div><div><h4>Global Stakeholder Delivery</h4><p>6+ years partnering with US, Indian, and UAE-based teams — bridging technical delivery and business outcomes across cultures and time zones.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT SHOWCASE -->
+<section id="projects" class="showcase">
+  <div class="sec-head">
+    <div class="kick">02 — Featured Work</div>
+    <h2>Project Showcase</h2>
+    <div class="rule"></div>
+    <p>Five representative projects drawn from real enterprise delivery — each illustrating a core capability mapped directly to the Marketing Operations & Data Specialist role.</p>
+  </div>
+  <div class="proj-grid">
+
+    <!-- P1: Salesforce Lead Management -->
+    <div class="proj">
+      <div class="proj-media">
+        <svg viewBox="0 0 560 320" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="pg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0A1620"/><stop offset="100%" stop-color="#004D4D"/></linearGradient>
+          </defs>
+          <rect width="560" height="320" fill="url(#pg1)"/>
+          <!-- Badge top-left inside SVG -->
+          <rect x="14" y="12" width="148" height="20" rx="5" fill="rgba(255,176,0,0.18)" stroke="rgba(255,176,0,0.4)" stroke-width="1"/>
+          <text x="88" y="25" text-anchor="middle" fill="#FFB000" font-size="9" font-family="sans-serif" font-weight="600" letter-spacing="1.2">SALESFORCE · SALES CLOUD</text>
+          <!-- Title row -->
+          <text x="20" y="50" fill="#00B4A0" font-size="9" font-family="monospace" letter-spacing="2" opacity=".7">LEAD LIFECYCLE · SALESFORCE SALES CLOUD</text>
+          <!-- Stage boxes -->
+          <g transform="translate(18,58)">
+            <!-- Lead -->
+            <rect x="0" y="0" width="92" height="50" rx="6" fill="rgba(0,180,160,0.13)" stroke="rgba(0,180,160,0.4)" stroke-width="1"/>
+            <text x="46" y="20" text-anchor="middle" fill="#00B4A0" font-size="10" font-family="sans-serif" font-weight="600">LEAD</text>
+            <text x="46" y="35" text-anchor="middle" fill="#B8C7CD" font-size="8.5" font-family="sans-serif">Web Form / API</text>
+            <text x="46" y="47" text-anchor="middle" fill="#8497A0" font-size="8" font-family="sans-serif">capture</text>
+            <!-- arrow -->
+            <text x="96" y="28" fill="#556570" font-size="14">→</text>
+            <!-- Qualify -->
+            <rect x="110" y="0" width="92" height="50" rx="6" fill="rgba(0,180,160,0.13)" stroke="rgba(0,180,160,0.4)" stroke-width="1"/>
+            <text x="156" y="20" text-anchor="middle" fill="#00B4A0" font-size="10" font-family="sans-serif" font-weight="600">QUALIFY</text>
+            <text x="156" y="35" text-anchor="middle" fill="#B8C7CD" font-size="8.5" font-family="sans-serif">Apex scoring</text>
+            <text x="156" y="47" text-anchor="middle" fill="#8497A0" font-size="8" font-family="sans-serif">+ dedup</text>
+            <!-- arrow -->
+            <text x="206" y="28" fill="#556570" font-size="14">→</text>
+            <!-- Route -->
+            <rect x="220" y="0" width="92" height="50" rx="6" fill="rgba(0,180,160,0.13)" stroke="rgba(0,180,160,0.4)" stroke-width="1"/>
+            <text x="266" y="20" text-anchor="middle" fill="#00B4A0" font-size="10" font-family="sans-serif" font-weight="600">ROUTE</text>
+            <text x="266" y="35" text-anchor="middle" fill="#B8C7CD" font-size="8.5" font-family="sans-serif">Flow Assignment</text>
+            <text x="266" y="47" text-anchor="middle" fill="#8497A0" font-size="8" font-family="sans-serif">real-time</text>
+            <!-- arrow -->
+            <text x="316" y="28" fill="#556570" font-size="14">→</text>
+            <!-- Nurture -->
+            <rect x="330" y="0" width="92" height="50" rx="6" fill="rgba(255,176,0,0.12)" stroke="rgba(255,176,0,0.4)" stroke-width="1"/>
+            <text x="376" y="20" text-anchor="middle" fill="#FFB000" font-size="10" font-family="sans-serif" font-weight="600">NURTURE</text>
+            <text x="376" y="35" text-anchor="middle" fill="#B8C7CD" font-size="8.5" font-family="sans-serif">Mktg Cloud</text>
+            <text x="376" y="47" text-anchor="middle" fill="#8497A0" font-size="8" font-family="sans-serif">email journeys</text>
+            <!-- arrow -->
+            <text x="426" y="28" fill="#556570" font-size="14">→</text>
+            <!-- Convert -->
+            <rect x="440" y="0" width="84" height="50" rx="6" fill="rgba(127,217,87,0.12)" stroke="rgba(127,217,87,0.35)" stroke-width="1"/>
+            <text x="482" y="20" text-anchor="middle" fill="#7FD957" font-size="10" font-family="sans-serif" font-weight="600">CONVERT</text>
+            <text x="482" y="35" text-anchor="middle" fill="#B8C7CD" font-size="8.5" font-family="sans-serif">Opportunity</text>
+            <text x="482" y="47" text-anchor="middle" fill="#8497A0" font-size="8" font-family="sans-serif">+ attribution</text>
+          </g>
+          <!-- KPI row -->
+          <g transform="translate(18,138)">
+            <rect x="0" y="0" width="118" height="56" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(0,180,160,0.2)" stroke-width="1"/>
+            <text x="59" y="24" text-anchor="middle" fill="#FFB000" font-size="22" font-family="Georgia,serif" font-weight="700">↓60%</text>
+            <text x="59" y="42" text-anchor="middle" fill="#B8C7CD" font-size="9" font-family="sans-serif">Response latency</text>
+            <text x="59" y="54" text-anchor="middle" fill="#8497A0" font-size="8" font-family="sans-serif">vs manual routing</text>
+
+            <rect x="132" y="0" width="118" height="56" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(0,180,160,0.2)" stroke-width="1"/>
+            <text x="191" y="24" text-anchor="middle" fill="#FFB000" font-size="22" font-family="Georgia,serif" font-weight="700">99%+</text>
+            <text x="191" y="42" text-anchor="middle" fill="#B8C7CD" font-size="9" font-family="sans-serif">Org availability</text>
+            <text x="191" y="54" text-anchor="middle" fill="#8497A0" font-size="8" font-family="sans-serif">CI/CD governed</text>
+
+            <rect x="264" y="0" width="118" height="56" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(0,180,160,0.2)" stroke-width="1"/>
+            <text x="323" y="24" text-anchor="middle" fill="#FFB000" font-size="22" font-family="Georgia,serif" font-weight="700">100%</text>
+            <text x="323" y="42" text-anchor="middle" fill="#B8C7CD" font-size="9" font-family="sans-serif">Funnel visibility</text>
+            <text x="323" y="54" text-anchor="middle" fill="#8497A0" font-size="8" font-family="sans-serif">first-touch → won</text>
+
+            <rect x="396" y="0" width="118" height="56" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(0,180,160,0.2)" stroke-width="1"/>
+            <text x="455" y="24" text-anchor="middle" fill="#FFB000" font-size="22" font-family="Georgia,serif" font-weight="700">3×</text>
+            <text x="455" y="42" text-anchor="middle" fill="#B8C7CD" font-size="9" font-family="sans-serif">Faster lead handling</text>
+            <text x="455" y="54" text-anchor="middle" fill="#8497A0" font-size="8" font-family="sans-serif">automated flow</text>
+          </g>
+          <!-- tech bar -->
+          <g transform="translate(18,214)">
+            <text x="0" y="12" fill="#8497A0" font-size="8.5" font-family="sans-serif" letter-spacing="1.2">TOOLS USED</text>
+            <rect x="0" y="18" width="68" height="18" rx="9" fill="rgba(0,180,160,0.13)" stroke="rgba(0,180,160,0.35)" stroke-width="1"/>
+            <text x="34" y="30" text-anchor="middle" fill="#00B4A0" font-size="8.5" font-family="sans-serif">Sales Cloud</text>
+            <rect x="76" y="18" width="76" height="18" rx="9" fill="rgba(0,180,160,0.13)" stroke="rgba(0,180,160,0.35)" stroke-width="1"/>
+            <text x="114" y="30" text-anchor="middle" fill="#00B4A0" font-size="8.5" font-family="sans-serif">Marketing Cloud</text>
+            <rect x="160" y="18" width="44" height="18" rx="9" fill="rgba(0,180,160,0.13)" stroke="rgba(0,180,160,0.35)" stroke-width="1"/>
+            <text x="182" y="30" text-anchor="middle" fill="#00B4A0" font-size="8.5" font-family="sans-serif">Apex</text>
+            <rect x="212" y="18" width="44" height="18" rx="9" fill="rgba(0,180,160,0.13)" stroke="rgba(0,180,160,0.35)" stroke-width="1"/>
+            <text x="234" y="30" text-anchor="middle" fill="#00B4A0" font-size="8.5" font-family="sans-serif">Flow</text>
+            <rect x="264" y="18" width="66" height="18" rx="9" fill="rgba(0,180,160,0.13)" stroke="rgba(0,180,160,0.35)" stroke-width="1"/>
+            <text x="297" y="30" text-anchor="middle" fill="#00B4A0" font-size="8.5" font-family="sans-serif">REST APIs</text>
+            <rect x="338" y="18" width="68" height="18" rx="9" fill="rgba(0,180,160,0.13)" stroke="rgba(0,180,160,0.35)" stroke-width="1"/>
+            <text x="372" y="30" text-anchor="middle" fill="#00B4A0" font-size="8.5" font-family="sans-serif">Azure DevOps</text>
+          </g>
+        </svg>
+      </div>
+      <div class="proj-body">
+        <h3>CRM Lead Lifecycle Automation — Salesforce Sales Cloud</h3>
+        <p>Designed and deployed the full lead-to-opportunity lifecycle at Internova Travel Group — automated capture via API/web forms, Apex-powered deduplication and scoring, Flow-based assignment routing to the right sales rep in real time, Marketing Cloud nurture journeys, and campaign attribution through to closed-won.</p>
+        <div class="proj-meta">
+          <div class="prob">Business Impact</div>
+          <div class="impact">↓60% response latency · 100% funnel visibility · 99%+ org uptime via CI/CD</div>
+        </div>
+        <div class="proj-tools"><span class="dt">Sales Cloud</span><span class="dt">Marketing Cloud</span><span class="dt">Apex</span><span class="dt">Flow</span><span class="dt">REST API</span><span class="dt">Azure DevOps</span></div>
+      </div>
+    </div>
+
+    <!-- P2: Workflow Automation -->
+    <div class="proj">
+      <div class="proj-media">
+        <svg viewBox="0 0 560 315" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="pg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0A1620"/><stop offset="100%" stop-color="#0F2A3F"/></linearGradient>
+          </defs>
+          <rect width="560" height="315" fill="url(#pg2)"/>
+          <!-- Badge inside SVG -->
+          <rect x="14" y="12" width="138" height="20" rx="5" fill="rgba(255,176,0,0.18)" stroke="rgba(255,176,0,0.4)" stroke-width="1"/>
+          <text x="83" y="25" text-anchor="middle" fill="#FFB000" font-size="9" font-family="sans-serif" font-weight="600" letter-spacing="1.2">WORKFLOW AUTOMATION</text>
+          <text x="20" y="48" fill="#00B4A0" font-size="9" font-family="monospace" letter-spacing="2" opacity=".7">MARKETING WORKFLOW ORCHESTRATION</text>
+          <!-- central orchestration visual -->
+          <!-- Hub circle -->
+          <circle cx="280" cy="160" r="50" fill="rgba(0,180,160,0.10)" stroke="rgba(0,180,160,0.5)" stroke-width="1.5"/>
+          <text x="280" y="154" text-anchor="middle" fill="#00B4A0" font-size="11" font-family="sans-serif" font-weight="700">FLOW</text>
+          <text x="280" y="169" text-anchor="middle" fill="#B8C7CD" font-size="9" font-family="sans-serif">Orchestrator</text>
+          <!-- Trigger nodes -->
+          <rect x="20" y="60" width="100" height="42" rx="7" fill="rgba(0,180,160,0.10)" stroke="rgba(0,180,160,0.35)" stroke-width="1"/>
+          <text x="70" y="78" text-anchor="middle" fill="#00B4A0" font-size="10" font-family="sans-serif" font-weight="600">Form Submit</text>
+          <text x="70" y="92" text-anchor="middle" fill="#8497A0" font-size="8.5" font-family="sans-serif">Web-to-Lead</text>
+          <line x1="120" y1="81" x2="228" y2="138" stroke="rgba(0,180,160,0.3)" stroke-width="1" stroke-dasharray="4,3"/>
+
+          <rect x="20" y="134" width="100" height="42" rx="7" fill="rgba(0,180,160,0.10)" stroke="rgba(0,180,160,0.35)" stroke-width="1"/>
+          <text x="70" y="152" text-anchor="middle" fill="#00B4A0" font-size="10" font-family="sans-serif" font-weight="600">Campaign</text>
+          <text x="70" y="166" text-anchor="middle" fill="#8497A0" font-size="8.5" font-family="sans-serif">Email trigger</text>
+          <line x1="120" y1="155" x2="230" y2="160" stroke="rgba(0,180,160,0.3)" stroke-width="1" stroke-dasharray="4,3"/>
+
+          <rect x="20" y="208" width="100" height="42" rx="7" fill="rgba(0,180,160,0.10)" stroke="rgba(0,180,160,0.35)" stroke-width="1"/>
+          <text x="70" y="226" text-anchor="middle" fill="#00B4A0" font-size="10" font-family="sans-serif" font-weight="600">API Event</text>
+          <text x="70" y="240" text-anchor="middle" fill="#8497A0" font-size="8.5" font-family="sans-serif">Platform Event</text>
+          <line x1="120" y1="229" x2="228" y2="182" stroke="rgba(0,180,160,0.3)" stroke-width="1" stroke-dasharray="4,3"/>
+
+          <!-- Output nodes -->
+          <rect x="440" y="60" width="100" height="42" rx="7" fill="rgba(255,176,0,0.10)" stroke="rgba(255,176,0,0.35)" stroke-width="1"/>
+          <text x="490" y="78" text-anchor="middle" fill="#FFB000" font-size="10" font-family="sans-serif" font-weight="600">Route Lead</text>
+          <text x="490" y="92" text-anchor="middle" fill="#8497A0" font-size="8.5" font-family="sans-serif">Assignment Rule</text>
+          <line x1="332" y1="138" x2="440" y2="81" stroke="rgba(255,176,0,0.3)" stroke-width="1" stroke-dasharray="4,3"/>
+
+          <rect x="440" y="134" width="100" height="42" rx="7" fill="rgba(255,176,0,0.10)" stroke="rgba(255,176,0,0.35)" stroke-width="1"/>
+          <text x="490" y="152" text-anchor="middle" fill="#FFB000" font-size="10" font-family="sans-serif" font-weight="600">Notify Team</text>
+          <text x="490" y="166" text-anchor="middle" fill="#8497A0" font-size="8.5" font-family="sans-serif">Email + Slack</text>
+          <line x1="330" y1="160" x2="440" y2="155" stroke="rgba(255,176,0,0.3)" stroke-width="1" stroke-dasharray="4,3"/>
+
+          <rect x="440" y="208" width="100" height="42" rx="7" fill="rgba(127,217,87,0.10)" stroke="rgba(127,217,87,0.3)" stroke-width="1"/>
+          <text x="490" y="226" text-anchor="middle" fill="#7FD957" font-size="10" font-family="sans-serif" font-weight="600">Log + Report</text>
+          <text x="490" y="240" text-anchor="middle" fill="#8497A0" font-size="8.5" font-family="sans-serif">Dashboard KPI</text>
+          <line x1="332" y1="182" x2="440" y2="229" stroke="rgba(127,217,87,0.3)" stroke-width="1" stroke-dasharray="4,3"/>
+
+          <text x="280" y="295" text-anchor="middle" fill="#556570" font-size="9" font-family="sans-serif">Internova Travel Group · Optum HealthCloud · Enterprise delivery</text>
+        </svg>
+      </div>
+      <div class="proj-body">
+        <h3>Marketing & Operational Workflow Automation</h3>
+        <p>Designed and delivered workflow orchestration frameworks across two enterprise contexts: campaign-request-to-approval flows, automated lead routing, HealthCloud care coordination automation, and cross-system event-driven triggers — all removing manual steps and reclaiming operational capacity for strategy.</p>
+        <div class="proj-meta">
+          <div class="prob">Business Impact</div>
+          <div class="impact">Manual hand-offs eliminated · SLA improvements across routing and case management · Scalable, auditable automation frameworks</div>
+        </div>
+        <div class="proj-tools"><span class="dt">Salesforce Flow</span><span class="dt">Apex</span><span class="dt">Process Builder</span><span class="dt">Platform Events</span><span class="dt">CI/CD</span></div>
+      </div>
+    </div>
+
+    <!-- P3: Dashboard Reporting -->
+    <div class="proj">
+      <div class="proj-media">
+        <svg viewBox="0 0 560 315" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="pg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0A1620"/><stop offset="100%" stop-color="#004D4D"/></linearGradient>
+            <linearGradient id="bar1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#00B4A0"/><stop offset="100%" stop-color="#004D4D"/></linearGradient>
+            <linearGradient id="bar2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFB000"/><stop offset="100%" stop-color="#7A5200"/></linearGradient>
+          </defs>
+          <rect width="560" height="315" fill="url(#pg3)"/>
+          <!-- Badge inside SVG -->
+          <rect x="14" y="12" width="170" height="20" rx="5" fill="rgba(255,176,0,0.18)" stroke="rgba(255,176,0,0.4)" stroke-width="1"/>
+          <text x="99" y="25" text-anchor="middle" fill="#FFB000" font-size="9" font-family="sans-serif" font-weight="600" letter-spacing="1.2">DATA ANALYTICS · DASHBOARDS</text>
+          <text x="20" y="48" fill="#00B4A0" font-size="9" font-family="monospace" letter-spacing="2" opacity=".7">CAMPAIGN ANALYTICS · KPI DASHBOARDS</text>
+          <!-- mini KPI cards top -->
+          <rect x="20" y="58" width="110" height="48" rx="8" fill="rgba(0,180,160,0.10)" stroke="rgba(0,180,160,0.3)" stroke-width="1"/>
+          <text x="75" y="80" text-anchor="middle" fill="#FFB000" font-size="20" font-family="Georgia,serif" font-weight="700">↑34%</text>
+          <text x="75" y="98" text-anchor="middle" fill="#B8C7CD" font-size="8.5" font-family="sans-serif">Conv. Rate</text>
+
+          <rect x="148" y="58" width="110" height="48" rx="8" fill="rgba(0,180,160,0.10)" stroke="rgba(0,180,160,0.3)" stroke-width="1"/>
+          <text x="203" y="80" text-anchor="middle" fill="#FFB000" font-size="20" font-family="Georgia,serif" font-weight="700">2.8×</text>
+          <text x="203" y="98" text-anchor="middle" fill="#B8C7CD" font-size="8.5" font-family="sans-serif">ROI vs prev Qtr</text>
+
+          <rect x="276" y="58" width="110" height="48" rx="8" fill="rgba(0,180,160,0.10)" stroke="rgba(0,180,160,0.3)" stroke-width="1"/>
+          <text x="331" y="80" text-anchor="middle" fill="#FFB000" font-size="20" font-family="Georgia,serif" font-weight="700">↓40%</text>
+          <text x="331" y="98" text-anchor="middle" fill="#B8C7CD" font-size="8.5" font-family="sans-serif">Report prep time</text>
+
+          <rect x="404" y="58" width="136" height="48" rx="8" fill="rgba(127,217,87,0.10)" stroke="rgba(127,217,87,0.3)" stroke-width="1"/>
+          <text x="472" y="80" text-anchor="middle" fill="#7FD957" font-size="20" font-family="Georgia,serif" font-weight="700">100%</text>
+          <text x="472" y="98" text-anchor="middle" fill="#B8C7CD" font-size="8.5" font-family="sans-serif">Funnel visibility</text>
+
+          <!-- Bar chart -->
+          <text x="20" y="124" fill="#8497A0" font-size="8.5" font-family="sans-serif" letter-spacing="1">CHANNEL PERFORMANCE (LEADS)</text>
+          <!-- bars -->
+          <rect x="30" y="160" width="34" height="60" rx="3" fill="url(#bar1)" opacity=".9"/>
+          <text x="47" y="155" text-anchor="middle" fill="#00B4A0" font-size="9" font-family="sans-serif">142</text>
+          <text x="47" y="235" text-anchor="middle" fill="#556570" font-size="8" font-family="sans-serif">Organic</text>
+
+          <rect x="80" y="145" width="34" height="75" rx="3" fill="url(#bar1)" opacity=".9"/>
+          <text x="97" y="140" text-anchor="middle" fill="#00B4A0" font-size="9" font-family="sans-serif">178</text>
+          <text x="97" y="235" text-anchor="middle" fill="#556570" font-size="8" font-family="sans-serif">Email</text>
+
+          <rect x="130" y="125" width="34" height="95" rx="3" fill="url(#bar2)" opacity=".9"/>
+          <text x="147" y="120" text-anchor="middle" fill="#FFB000" font-size="9" font-family="sans-serif">224</text>
+          <text x="147" y="235" text-anchor="middle" fill="#556570" font-size="8" font-family="sans-serif">Paid</text>
+
+          <rect x="180" y="170" width="34" height="50" rx="3" fill="url(#bar1)" opacity=".7"/>
+          <text x="197" y="165" text-anchor="middle" fill="#00B4A0" font-size="9" font-family="sans-serif">119</text>
+          <text x="197" y="235" text-anchor="middle" fill="#556570" font-size="8" font-family="sans-serif">Social</text>
+
+          <rect x="230" y="138" width="34" height="82" rx="3" fill="url(#bar1)" opacity=".9"/>
+          <text x="247" y="133" text-anchor="middle" fill="#00B4A0" font-size="9" font-family="sans-serif">194</text>
+          <text x="247" y="235" text-anchor="middle" fill="#556570" font-size="8" font-family="sans-serif">Referral</text>
+
+          <!-- Line chart segment -->
+          <text x="310" y="112" fill="#8497A0" font-size="8.5" font-family="sans-serif" letter-spacing="1">PIPELINE VELOCITY TREND</text>
+          <polyline points="315,215 355,190 395,182 435,165 475,148 515,130" fill="none" stroke="#00B4A0" stroke-width="2" stroke-linejoin="round"/>
+          <polyline points="315,215 355,190 395,182 435,165 475,148 515,130 515,235 315,235" fill="rgba(0,180,160,0.08)" stroke="none"/>
+          <circle cx="355" cy="190" r="3" fill="#00B4A0"/>
+          <circle cx="395" cy="182" r="3" fill="#00B4A0"/>
+          <circle cx="435" cy="165" r="3" fill="#FFB000"/>
+          <circle cx="475" cy="148" r="3" fill="#00B4A0"/>
+          <circle cx="515" cy="130" r="3" fill="#7FD957"/>
+          <line x1="315" y1="235" x2="530" y2="235" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+          <text x="320" y="250" fill="#556570" font-size="8" font-family="sans-serif">Q1</text>
+          <text x="360" y="250" fill="#556570" font-size="8" font-family="sans-serif">Q2</text>
+          <text x="400" y="250" fill="#556570" font-size="8" font-family="sans-serif">Q3</text>
+          <text x="440" y="250" fill="#FFB000" font-size="8" font-family="sans-serif">Q4</text>
+          <text x="480" y="250" fill="#556570" font-size="8" font-family="sans-serif">Q5</text>
+          <text x="510" y="250" fill="#7FD957" font-size="8" font-family="sans-serif">Q6</text>
+
+          <text x="280" y="295" text-anchor="middle" fill="#556570" font-size="9" font-family="sans-serif">Salesforce · Informatica ETL · Python Analytics · Executive KPI Reporting</text>
+        </svg>
+      </div>
+      <div class="proj-body">
+        <h3>Campaign Analytics & KPI Dashboard Architecture</h3>
+        <p>Built and maintained executive-facing dashboards across Salesforce and data analytics platforms — covering lead conversion by channel, campaign ROI, pipeline velocity, and funnel attribution. At Optum, engineered ETL pipelines (Informatica + Python) transforming raw multi-source data into interactive operational reporting for clinical and business leadership.</p>
+        <div class="proj-meta">
+          <div class="prob">Business Impact</div>
+          <div class="impact">↓40% reporting prep time · Real-time funnel visibility · Informed budget and channel allocation decisions</div>
+        </div>
+        <div class="proj-tools"><span class="dt">Salesforce Dashboards</span><span class="dt">Informatica ETL</span><span class="dt">Python</span><span class="dt">SQL</span><span class="dt">Power BI (developing)</span></div>
+      </div>
+    </div>
+
+    <!-- P4: API Integration -->
+    <div class="proj">
+      <div class="proj-media">
+        <svg viewBox="0 0 560 315" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="pg4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#081826"/><stop offset="100%" stop-color="#0F2A3F"/></linearGradient>
+          </defs>
+          <rect width="560" height="315" fill="url(#pg4)"/>
+          <!-- Badge inside SVG -->
+          <rect x="14" y="12" width="176" height="20" rx="5" fill="rgba(255,176,0,0.18)" stroke="rgba(255,176,0,0.4)" stroke-width="1"/>
+          <text x="102" y="25" text-anchor="middle" fill="#FFB000" font-size="9" font-family="sans-serif" font-weight="600" letter-spacing="1.2">API INTEGRATION ARCHITECTURE</text>
+          <text x="20" y="48" fill="#00B4A0" font-size="9" font-family="monospace" letter-spacing="2" opacity=".7">ENTERPRISE MULTI-SYSTEM INTEGRATION MAP</text>
+
+          <!-- central Salesforce hub -->
+          <rect x="200" y="120" width="160" height="70" rx="10" fill="rgba(0,180,160,0.15)" stroke="rgba(0,180,160,0.55)" stroke-width="1.5"/>
+          <text x="280" y="148" text-anchor="middle" fill="#00B4A0" font-size="13" font-family="sans-serif" font-weight="700">Salesforce</text>
+          <text x="280" y="166" text-anchor="middle" fill="#B8C7CD" font-size="9" font-family="sans-serif">CRM · Integration Hub</text>
+          <text x="280" y="181" text-anchor="middle" fill="#8497A0" font-size="8" font-family="sans-serif">REST · SOAP · Platform Events</text>
+
+          <!-- connected systems -->
+          <!-- Marketing Platform -->
+          <rect x="20" y="60" width="130" height="44" rx="7" fill="rgba(255,176,0,0.10)" stroke="rgba(255,176,0,0.35)" stroke-width="1"/>
+          <text x="85" y="80" text-anchor="middle" fill="#FFB000" font-size="10" font-family="sans-serif" font-weight="600">Marketing Cloud</text>
+          <text x="85" y="94" text-anchor="middle" fill="#8497A0" font-size="8.5" font-family="sans-serif">Email · Journeys</text>
+          <line x1="150" y1="82" x2="200" y2="142" stroke="rgba(255,176,0,0.35)" stroke-width="1.2" stroke-dasharray="5,3"/>
+          <text x="170" y="106" fill="#556570" font-size="8" font-family="sans-serif">REST API</text>
+
+          <!-- Web Forms -->
+          <rect x="20" y="146" width="130" height="44" rx="7" fill="rgba(0,180,160,0.10)" stroke="rgba(0,180,160,0.35)" stroke-width="1"/>
+          <text x="85" y="166" text-anchor="middle" fill="#00B4A0" font-size="10" font-family="sans-serif" font-weight="600">Web Forms</text>
+          <text x="85" y="180" text-anchor="middle" fill="#8497A0" font-size="8.5" font-family="sans-serif">Web-to-Lead · API</text>
+          <line x1="150" y1="168" x2="200" y2="168" stroke="rgba(0,180,160,0.35)" stroke-width="1.2" stroke-dasharray="5,3"/>
+          <text x="158" y="163" fill="#556570" font-size="8" font-family="sans-serif">REST</text>
+
+          <!-- SharePoint -->
+          <rect x="20" y="232" width="130" height="44" rx="7" fill="rgba(0,180,160,0.10)" stroke="rgba(0,180,160,0.35)" stroke-width="1"/>
+          <text x="85" y="252" text-anchor="middle" fill="#00B4A0" font-size="10" font-family="sans-serif" font-weight="600">SharePoint</text>
+          <text x="85" y="266" text-anchor="middle" fill="#8497A0" font-size="8.5" font-family="sans-serif">Content · Docs</text>
+          <line x1="150" y1="254" x2="200" y2="195" stroke="rgba(0,180,160,0.35)" stroke-width="1.2" stroke-dasharray="5,3"/>
+          <text x="160" y="235" fill="#556570" font-size="8" font-family="sans-serif">Graph API</text>
+
+          <!-- Analytics -->
+          <rect x="410" y="60" width="130" height="44" rx="7" fill="rgba(127,217,87,0.10)" stroke="rgba(127,217,87,0.3)" stroke-width="1"/>
+          <text x="475" y="80" text-anchor="middle" fill="#7FD957" font-size="10" font-family="sans-serif" font-weight="600">Analytics Layer</text>
+          <text x="475" y="94" text-anchor="middle" fill="#8497A0" font-size="8.5" font-family="sans-serif">ETL · Python · BI</text>
+          <line x1="360" y1="142" x2="410" y2="82" stroke="rgba(127,217,87,0.3)" stroke-width="1.2" stroke-dasharray="5,3"/>
+          <text x="378" y="106" fill="#556570" font-size="8" font-family="sans-serif">Data sync</text>
+
+          <!-- Data Sources -->
+          <rect x="410" y="146" width="130" height="44" rx="7" fill="rgba(0,180,160,0.10)" stroke="rgba(0,180,160,0.35)" stroke-width="1"/>
+          <text x="475" y="166" text-anchor="middle" fill="#00B4A0" font-size="10" font-family="sans-serif" font-weight="600">Third-party Systems</text>
+          <text x="475" y="180" text-anchor="middle" fill="#8497A0" font-size="8.5" font-family="sans-serif">Travel · Booking APIs</text>
+          <line x1="360" y1="168" x2="410" y2="168" stroke="rgba(0,180,160,0.35)" stroke-width="1.2" stroke-dasharray="5,3"/>
+          <text x="365" y="163" fill="#556570" font-size="8" font-family="sans-serif">SOAP</text>
+
+          <!-- CI/CD -->
+          <rect x="410" y="232" width="130" height="44" rx="7" fill="rgba(255,176,0,0.10)" stroke="rgba(255,176,0,0.35)" stroke-width="1"/>
+          <text x="475" y="252" text-anchor="middle" fill="#FFB000" font-size="10" font-family="sans-serif" font-weight="600">Azure DevOps</text>
+          <text x="475" y="266" text-anchor="middle" fill="#8497A0" font-size="8.5" font-family="sans-serif">CI/CD · Git · Releases</text>
+          <line x1="360" y1="195" x2="410" y2="254" stroke="rgba(255,176,0,0.3)" stroke-width="1.2" stroke-dasharray="5,3"/>
+          <text x="370" y="235" fill="#556570" font-size="8" font-family="sans-serif">DevOps</text>
+
+          <text x="280" y="298" text-anchor="middle" fill="#556570" font-size="9" font-family="sans-serif">Internova Travel Group · Enterprise multi-system integration architecture</text>
+        </svg>
+      </div>
+      <div class="proj-body">
+        <h3>Enterprise API Integration Architecture</h3>
+        <p>Designed and maintained secure, scalable REST and SOAP API integrations connecting Salesforce with Marketing Cloud, web forms, SharePoint, third-party booking platforms, and analytics layers — enabling bi-directional, real-time data flows across all core marketing and sales systems. Governed by Azure DevOps CI/CD with zero-downtime deployment standards.</p>
+        <div class="proj-meta">
+          <div class="prob">Business Impact</div>
+          <div class="impact">Eliminated data silos · Real-time cross-system sync · Secure, versioned, enterprise-grade integration governance</div>
+        </div>
+        <div class="proj-tools"><span class="dt">REST API</span><span class="dt">SOAP API</span><span class="dt">Webhooks</span><span class="dt">SharePoint</span><span class="dt">Azure DevOps</span><span class="dt">Git</span></div>
+      </div>
+    </div>
+
+    <!-- P5: AI-Assisted CRM (wide) -->
+    <div class="proj wide">
+      <div class="proj-media">
+        <svg viewBox="0 0 1120 230" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="pg5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0A1620"/><stop offset="100%" stop-color="#0F2A3F"/></linearGradient>
+          </defs>
+          <rect width="1120" height="230" fill="url(#pg5)"/>
+          <!-- Badge inside SVG -->
+          <rect x="18" y="10" width="188" height="20" rx="5" fill="rgba(255,176,0,0.18)" stroke="rgba(255,176,0,0.4)" stroke-width="1"/>
+          <text x="112" y="23" text-anchor="middle" fill="#FFB000" font-size="9" font-family="sans-serif" font-weight="600" letter-spacing="1.2">GENERATIVE AI · APPLIED LLMs</text>
+          <text x="30" y="42" fill="#00B4A0" font-size="9" font-family="monospace" letter-spacing="2" opacity=".7">AI-AUGMENTED MARKETING OPERATIONS PIPELINE</text>
+
+          <!-- Pipeline nodes — shifted down from y=55 to y=60 -->
+          <rect x="30" y="60" width="130" height="70" rx="9" fill="rgba(0,180,160,0.13)" stroke="rgba(0,180,160,0.45)" stroke-width="1.2"/>
+          <text x="95" y="85" text-anchor="middle" fill="#00B4A0" font-size="11" font-family="sans-serif" font-weight="700">CRM Data</text>
+          <text x="95" y="101" text-anchor="middle" fill="#B8C7CD" font-size="9" font-family="sans-serif">Leads · Contacts</text>
+          <text x="95" y="116" text-anchor="middle" fill="#8497A0" font-size="8" font-family="sans-serif">Salesforce Sales Cloud</text>
+
+          <text x="164" y="100" fill="#556570" font-size="18">→</text>
+
+          <rect x="180" y="60" width="140" height="70" rx="9" fill="rgba(0,180,160,0.13)" stroke="rgba(0,180,160,0.45)" stroke-width="1.2"/>
+          <text x="250" y="83" text-anchor="middle" fill="#00B4A0" font-size="11" font-family="sans-serif" font-weight="700">AI Lead Scoring</text>
+          <text x="250" y="99" text-anchor="middle" fill="#B8C7CD" font-size="9" font-family="sans-serif">Einstein AI · LLM</text>
+          <text x="250" y="114" text-anchor="middle" fill="#8497A0" font-size="8" font-family="sans-serif">Enrichment + Intent</text>
+
+          <text x="324" y="100" fill="#556570" font-size="18">→</text>
+
+          <rect x="340" y="60" width="140" height="70" rx="9" fill="rgba(255,176,0,0.13)" stroke="rgba(255,176,0,0.45)" stroke-width="1.2"/>
+          <text x="410" y="83" text-anchor="middle" fill="#FFB000" font-size="11" font-family="sans-serif" font-weight="700">Prompt Engine</text>
+          <text x="410" y="99" text-anchor="middle" fill="#B8C7CD" font-size="9" font-family="sans-serif">GPT-4 / Azure OpenAI</text>
+          <text x="410" y="114" text-anchor="middle" fill="#8497A0" font-size="8" font-family="sans-serif">Prompt-engineered</text>
+
+          <text x="484" y="100" fill="#556570" font-size="18">→</text>
+
+          <rect x="500" y="60" width="160" height="70" rx="9" fill="rgba(255,176,0,0.13)" stroke="rgba(255,176,0,0.45)" stroke-width="1.2"/>
+          <text x="580" y="83" text-anchor="middle" fill="#FFB000" font-size="11" font-family="sans-serif" font-weight="700">Content Gen</text>
+          <text x="580" y="99" text-anchor="middle" fill="#B8C7CD" font-size="9" font-family="sans-serif">Email · Social · Web</text>
+          <text x="580" y="114" text-anchor="middle" fill="#8497A0" font-size="8" font-family="sans-serif">Brand-governed, localized</text>
+
+          <text x="664" y="100" fill="#556570" font-size="18">→</text>
+
+          <rect x="680" y="60" width="150" height="70" rx="9" fill="rgba(0,180,160,0.13)" stroke="rgba(0,180,160,0.45)" stroke-width="1.2"/>
+          <text x="755" y="83" text-anchor="middle" fill="#00B4A0" font-size="11" font-family="sans-serif" font-weight="700">Distribution</text>
+          <text x="755" y="99" text-anchor="middle" fill="#B8C7CD" font-size="9" font-family="sans-serif">Mktg Cloud Journeys</text>
+          <text x="755" y="114" text-anchor="middle" fill="#8497A0" font-size="8" font-family="sans-serif">Automated multi-channel</text>
+
+          <text x="834" y="100" fill="#556570" font-size="18">→</text>
+
+          <rect x="850" y="60" width="150" height="70" rx="9" fill="rgba(127,217,87,0.12)" stroke="rgba(127,217,87,0.38)" stroke-width="1.2"/>
+          <text x="925" y="83" text-anchor="middle" fill="#7FD957" font-size="11" font-family="sans-serif" font-weight="700">Measure &amp; Loop</text>
+          <text x="925" y="99" text-anchor="middle" fill="#B8C7CD" font-size="9" font-family="sans-serif">Dashboard · Power BI</text>
+          <text x="925" y="114" text-anchor="middle" fill="#8497A0" font-size="8" font-family="sans-serif">Attribution feedback</text>
+
+          <!-- KPI row -->
+          <rect x="1020" y="60" width="80" height="32" rx="6" fill="rgba(127,217,87,0.10)" stroke="rgba(127,217,87,0.3)" stroke-width="1"/>
+          <text x="1060" y="75" text-anchor="middle" fill="#7FD957" font-size="12" font-family="Georgia,serif" font-weight="700">↑30%</text>
+          <text x="1060" y="87" text-anchor="middle" fill="#8497A0" font-size="7.5" font-family="sans-serif">Content velocity</text>
+          <rect x="1020" y="98" width="80" height="32" rx="6" fill="rgba(255,176,0,0.10)" stroke="rgba(255,176,0,0.3)" stroke-width="1"/>
+          <text x="1060" y="113" text-anchor="middle" fill="#FFB000" font-size="12" font-family="Georgia,serif" font-weight="700">Multi</text>
+          <text x="1060" y="125" text-anchor="middle" fill="#8497A0" font-size="7.5" font-family="sans-serif">Lang · channels</text>
+
+          <text x="560" y="180" text-anchor="middle" fill="#8497A0" font-size="9" font-family="sans-serif">Capability: Einstein AI (deployed) · LLMs / Prompt Engineering · RAG · Azure OpenAI · Generative content (active development)</text>
+          <text x="560" y="198" text-anchor="middle" fill="#556570" font-size="8.5" font-family="sans-serif">Grounded in real Salesforce AI deployment · Actively building LLM/GenAI layer</text>
+        </svg>
+      </div>
+      <div class="proj-body">
+        <h3>AI-Augmented CRM & Marketing Content Pipeline</h3>
+        <p>Deployed Einstein AI for lead scoring, enrichment, and prioritization within Salesforce — improving lead quality signals for sales teams. Now building the generative AI layer: a prompt-engineered LLM pipeline that repurposes and localizes marketing content across channels and markets, with brand-voice governance, semantic asset indexing (RAG), and attribution feedback loops closing back to the CRM dashboard.</p>
+        <div class="proj-meta">
+          <div class="prob">Business Impact</div>
+          <div class="impact">Improved lead quality signals via AI scoring · Content generation velocity ↑ · Multi-channel, multi-market localization at scale (in development)</div>
+        </div>
+        <div class="proj-tools"><span class="dt">Einstein AI</span><span class="dt">LLMs</span><span class="dt">Prompt Engineering</span><span class="dt">Python</span><span class="dt">RAG</span><span class="dt">Azure OpenAI</span><span class="dt">Marketing Cloud</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section id="cases" class="cs-section">
+  <div class="sec-head">
+    <div class="kick">03 — Solution Designs</div>
+    <h2>Case Studies</h2>
+    <div class="rule"></div>
+    <p>Three solution designs showing how I'd architect core Marketing Operations & Data Specialist systems — each grounded in my real enterprise automation, integration, and analytics experience.</p>
+  </div>
+  <div class="callout">
+    <p><strong>Honest framing:</strong> these are solution designs / proofs-of-concept illustrating my architectural thinking, grounded in real delivery experience. Metrics are indicative targets. I clearly label what I've deployed versus what I'm building, because credibility in an interview matters more than overclaiming.</p>
+  </div>
+  <div class="cs">
+
+    <!-- CS1: AI Marketing Intelligence -->
+    <div class="cs-card">
+      <div class="cs-top"><div class="glow"></div>
+        <div class="cs-num">CASE STUDY 01</div>
+        <h3>AI-Powered Marketing Intelligence Platform</h3>
+        <span class="cs-flag">Solution Design · In Development</span>
+      </div>
+      <div class="cs-body">
+        <div class="cs-4col">
+          <div class="cs-block">
+            <div class="cs-lbl">Problem</div>
+            <div class="cs-txt">Marketing data lives in separate systems — CRM, campaign tools, web analytics, and revenue data are siloed. Leaders can't get a unified real-time answer without manual analyst work across platforms.</div>
+          </div>
+          <div class="cs-block solution">
+            <div class="cs-lbl">Solution</div>
+            <div class="cs-txt">A unified ETL pipeline syncs CRM and Snowflake; a RAG layer lets an LLM query the data in plain English; Power BI delivers dashboards for executives. From question to insight in under 30 seconds.</div>
+          </div>
+          <div class="cs-block tools">
+            <div class="cs-lbl">Tools</div>
+            <div class="cs-txt">Snowflake · Power BI · Python ETL · LLM / RAG · REST APIs · Salesforce Data Export</div>
+          </div>
+          <div class="cs-block impact">
+            <div class="cs-lbl">Business Impact</div>
+            <div class="cs-txt">↓40% reporting time · &lt;30s AI query response · 3× faster strategic decisions · 100% unified data view across systems</div>
+          </div>
+        </div>
+        <div class="flow"><div class="flow-t">Architecture</div><div class="flow-row">
+          <div class="node">CRM<br><small>Leads · Campaigns</small></div><div class="arr">→</div>
+          <div class="node">ETL Pipeline<br><small>Python · APIs</small></div><div class="arr">→</div>
+          <div class="node">Snowflake<br><small>Unified data</small></div><div class="arr">→</div>
+          <div class="node amber">RAG + LLM<br><small>NL query layer</small></div><div class="arr">→</div>
+          <div class="node">Power BI<br><small>Exec dashboards</small></div><div class="arr">→</div>
+          <div class="node lime">Decisions<br><small>Business insight</small></div>
+        </div></div>
+        <div class="kpis">
+          <div class="kpi"><div class="n">↓40%</div><div class="l">Reporting time (target)</div></div>
+          <div class="kpi"><div class="n">&lt;30s</div><div class="l">AI query response</div></div>
+          <div class="kpi"><div class="n">3×</div><div class="l">Faster decisions</div></div>
+          <div class="kpi"><div class="n">100%</div><div class="l">Unified data view</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CS2: Marketing Automation CoE -->
+    <div class="cs-card">
+      <div class="cs-top"><div class="glow"></div>
+        <div class="cs-num">CASE STUDY 02</div>
+        <h3>Marketing Automation Centre of Excellence</h3>
+        <span class="cs-flag">Solution Design · POC</span>
+      </div>
+      <div class="cs-body">
+        <div class="cs-4col">
+          <div class="cs-block">
+            <div class="cs-lbl">Problem</div>
+            <div class="cs-txt">Global marketing teams use fragmented tools with no shared standards or governance. Repetitive manual work — data entry, routing, campaign setup, reporting — drains capacity that should go to strategy.</div>
+          </div>
+          <div class="cs-block solution">
+            <div class="cs-lbl">Solution</div>
+            <div class="cs-txt">A CoE standardizes workflows on Power Automate and n8n, integrated with core systems via REST APIs, with Power BI as the central reporting layer. Governance covers naming, versioning, change control, and SLAs.</div>
+          </div>
+          <div class="cs-block tools">
+            <div class="cs-lbl">Tools</div>
+            <div class="cs-txt">Power Automate · n8n · REST APIs · Snowflake · Power BI · Python · Azure DevOps</div>
+          </div>
+          <div class="cs-block impact">
+            <div class="cs-lbl">Business Impact</div>
+            <div class="cs-txt">↓70% manual tasks (target) · 48h saved/week · 5× faster go-live · 100% standardized operational governance across teams</div>
+          </div>
+        </div>
+        <div class="flow"><div class="flow-t">Workflow Example</div><div class="flow-row">
+          <div class="node">Form / Trigger<br><small>n8n webhook</small></div><div class="arr">→</div>
+          <div class="node">Enrich &amp; Route<br><small>Power Automate</small></div><div class="arr">→</div>
+          <div class="node amber">Write &amp; Notify<br><small>Snowflake · Slack</small></div><div class="arr">→</div>
+          <div class="node">Report<br><small>Power BI refresh</small></div><div class="arr">→</div>
+          <div class="node lime">Govern<br><small>Audit · SLA</small></div>
+        </div></div>
+        <div class="kpis">
+          <div class="kpi"><div class="n">↓70%</div><div class="l">Manual tasks (target)</div></div>
+          <div class="kpi"><div class="n">48h</div><div class="l">Saved / week</div></div>
+          <div class="kpi"><div class="n">5×</div><div class="l">Faster go-live</div></div>
+          <div class="kpi"><div class="n">100%</div><div class="l">Standardized ops</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CS3: GenAI Content -->
+    <div class="cs-card">
+      <div class="cs-top"><div class="glow"></div>
+        <div class="cs-num">CASE STUDY 03</div>
+        <h3>Generative AI Content &amp; Knowledge Engine</h3>
+        <span class="cs-flag">Solution Design · Active Build</span>
+      </div>
+      <div class="cs-body">
+        <div class="cs-4col">
+          <div class="cs-block">
+            <div class="cs-lbl">Problem</div>
+            <div class="cs-txt">Marketing content must be created, localized, and distributed across many channels and markets — fast and on-brand. Manual repurposing is slow and inconsistent; institutional knowledge is hard to search.</div>
+          </div>
+          <div class="cs-block solution">
+            <div class="cs-lbl">Solution</div>
+            <div class="cs-txt">A generative AI layer repurposes and localizes content from a single source using prompt engineering, enforces brand voice, and indexes assets for semantic search — centralizing media and metadata across markets.</div>
+          </div>
+          <div class="cs-block tools">
+            <div class="cs-lbl">Tools</div>
+            <div class="cs-txt">Python · Azure OpenAI / GPT-4 · Prompt Engineering · RAG · Vector Search · Marketing Cloud</div>
+          </div>
+          <div class="cs-block impact">
+            <div class="cs-lbl">Business Impact</div>
+            <div class="cs-txt">↑30% content velocity (target) · Multi-language/channel output from one source · 100% brand and metadata governance · Semantic asset search</div>
+          </div>
+        </div>
+        <div class="flow"><div class="flow-t">Architecture</div><div class="flow-row">
+          <div class="node">Source Content<br><small>+ brand rules</small></div><div class="arr">→</div>
+          <div class="node amber">LLM Engine<br><small>Prompt-engineered</small></div><div class="arr">→</div>
+          <div class="node">Multi-channel<br><small>Localized output</small></div><div class="arr">→</div>
+          <div class="node">Asset Index<br><small>RAG · Semantic</small></div><div class="arr">→</div>
+          <div class="node lime">Distribute<br><small>Mktg Cloud</small></div>
+        </div></div>
+        <div class="kpis">
+          <div class="kpi"><div class="n">↑30%</div><div class="l">Content velocity</div></div>
+          <div class="kpi"><div class="n">Multi</div><div class="l">Languages / channels</div></div>
+          <div class="kpi"><div class="n">1</div><div class="l">Central source of truth</div></div>
+          <div class="kpi"><div class="n">100%</div><div class="l">Metadata coverage</div></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills-section">
+  <div class="sec-head">
+    <div class="kick">04 — Capabilities</div>
+    <h2>Skills, honestly tiered</h2>
+    <div class="rule"></div>
+    <p>What I can do today in enterprise delivery, and what I'm actively building toward this role — clearly separated, because credibility in an interview matters more than a long keyword list.</p>
+  </div>
+  <div class="sk-wrap">
+    <div class="sk-card proven">
+      <h3>Proven · 6+ years enterprise delivery</h3>
+      <div class="tagline">Demonstrable across real, globally distributed projects</div>
+      <div class="sk-row"><div class="cat">CRM & Marketing Operations</div><div class="sk-chips"><span class="sc">Salesforce Sales Cloud</span><span class="sc">Marketing Cloud</span><span class="sc">Service Cloud</span><span class="sc">HealthCloud</span><span class="sc">Lead Lifecycle Management</span><span class="sc">Campaign Attribution</span></div></div>
+      <div class="sk-row"><div class="cat">Automation & Workflow</div><div class="sk-chips"><span class="sc">Salesforce Flow</span><span class="sc">Process Builder</span><span class="sc">Apex Triggers</span><span class="sc">Email-to-Case</span><span class="sc">CI/CD Automation</span></div></div>
+      <div class="sk-row"><div class="cat">API Integration</div><div class="sk-chips"><span class="sc">REST API</span><span class="sc">SOAP API</span><span class="sc">Webhooks</span><span class="sc">JSON</span><span class="sc">Platform Events</span><span class="sc">SharePoint Integration</span></div></div>
+      <div class="sk-row"><div class="cat">Data & Reporting</div><div class="sk-chips"><span class="sc">ETL (Informatica)</span><span class="sc">SQL / SOQL</span><span class="sc">Python Analytics</span><span class="sc">KPI Dashboards</span><span class="sc">Data Migration</span></div></div>
+      <div class="sk-row"><div class="cat">AI (Deployed)</div><div class="sk-chips"><span class="sc">Einstein AI</span><span class="sc">AI Lead Scoring</span><span class="sc">Lead Enrichment</span><span class="sc">Prompt Engineering (applied)</span></div></div>
+      <div class="sk-row"><div class="cat">Engineering Discipline</div><div class="sk-chips"><span class="sc">Git</span><span class="sc">Azure DevOps CI/CD</span><span class="sc">Security Governance</span><span class="sc">Agile / Scrum · PMI-ACP</span></div></div>
+    </div>
+    <div class="sk-card dev">
+      <h3>Actively developing · hands-on builds</h3>
+      <div class="tagline">In the project showcase above — ramping to production speed</div>
+      <div class="sk-row"><div class="cat">Automation Platforms</div><div class="sk-chips"><span class="sc">Power Automate</span><span class="sc">n8n</span><span class="sc">UiPath (concepts)</span></div></div>
+      <div class="sk-row"><div class="cat">Data & BI Stack</div><div class="sk-chips"><span class="sc">Snowflake</span><span class="sc">Power BI</span><span class="sc">ETL Pipeline Design</span><span class="sc">Data Modeling</span></div></div>
+      <div class="sk-row"><div class="cat">Generative AI</div><div class="sk-chips"><span class="sc">LLMs (GPT-4 / Azure OpenAI)</span><span class="sc">RAG</span><span class="sc">Vector Search</span><span class="sc">GenAI Content Pipelines</span></div></div>
+      <div class="sk-row"><div class="cat">Programming Depth</div><div class="sk-chips"><span class="sc">Python (ETL / data pipelines)</span><span class="sc">JavaScript (deepening)</span></div></div>
+      <div class="sk-row"><div class="cat">Domain</div><div class="sk-chips"><span class="sc">Marketing Operations Workflows</span><span class="sc">Campaign Analytics</span><span class="sc">MarTech Stack Integration</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="glow"></div>
+  <h2>Let's build the automated, data-driven<br>marketing engine</h2>
+  <p>Open to Marketing Operations & Data Specialist roles. Enterprise discipline, integration depth, and applied AI — with working proof.</p>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <div class="ic">📍</div>
+      <div class="lbl">Location</div>
+      <div class="val">Dubai, UAE</div>
+    </div>
+    <div class="contact-card">
+      <div class="ic">📞</div>
+      <div class="lbl">Phone</div>
+      <div class="val"><a href="tel:+971527071692">+971 52 707 1692</a></div>
+    </div>
+    <div class="contact-card">
+      <div class="ic">✉️</div>
+      <div class="lbl">Email</div>
+      <div class="val"><a href="mailto:araasha97@gmail.com">araasha97@gmail.com</a></div>
+    </div>
+    <div class="contact-card">
+      <div class="ic">🔗</div>
+      <div class="lbl">LinkedIn</div>
+      <div class="val"><a href="https://linkedin.com/in/aasha-ramalingam" target="_blank">linkedin.com/in/aasha-ramalingam</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Aasha Arumugam Ramalingam &nbsp;·&nbsp; Marketing Operations &nbsp;·&nbsp; Data Analytics &nbsp;·&nbsp; Automation &nbsp;·&nbsp; Applied AI</footer>
+
+<!-- PDF export via print -->
+<script>
+  // PDF download via browser print dialog
+  document.querySelectorAll('[data-pdf-download]').forEach(el => {
+    el.addEventListener('click', e => {
+      e.preventDefault();
+      window.print();
+    });
+  });
+
+  // Smooth scroll for nav
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth'}); }
+    });
+  });
+
+  // Subtle scroll-fade for project cards
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if(e.isIntersecting){ e.target.style.opacity='1'; e.target.style.transform='translateY(0)'; }
+    });
+  }, {threshold:0.1});
+
+  document.querySelectorAll('.proj,.cs-card,.sk-card').forEach(el => {
+    el.style.opacity='0';
+    el.style.transform='translateY(24px)';
+    el.style.transition='opacity 0.5s ease, transform 0.5s ease';
+    observer.observe(el);
+  });
+</script>
+
+</body>
+</html>
